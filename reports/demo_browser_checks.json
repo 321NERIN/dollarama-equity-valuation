@@ -50,7 +50,7 @@
       "passed": true
     },
     {
-      "check": "Source search displays an honest empty state, filters multiple terms and restores all16 sources",
+      "check": "Source search displays an honest empty state, filters multiple terms and restores all 16 sources",
       "passed": true
     },
     {
@@ -62,7 +62,7 @@
       "passed": true
     },
     {
-      "check": "Canada comparable-sales guidance midpoint displays4.45%, distinct from later analyst estimates",
+      "check": "Canada comparable-sales guidance midpoint displays 4.45%, distinct from later analyst estimates",
       "passed": true
     },
     {
