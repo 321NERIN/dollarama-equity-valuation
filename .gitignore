@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+data/raw/*
+!data/raw/README.md
+!data/raw/.gitkeep
+~$*.xlsx
+.env
