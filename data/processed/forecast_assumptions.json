@@ -1,0 +1,660 @@
+{
+  "as_of": "2026-12-21",
+  "periods": [
+    "Q4 FY2027",
+    "FY2028",
+    "FY2029",
+    "FY2030",
+    "FY2031",
+    "FY2032"
+  ],
+  "drivers": [
+    {
+      "id": "canada_stores",
+      "label": "Canada net new stores",
+      "unit": "stores",
+      "values": [
+        70,
+        65,
+        60,
+        55,
+        50,
+        50
+      ],
+      "rationale": "FY2027 full-year guidance midpoint. Later years are analyst assumptions.",
+      "guidance": "net_new_stores",
+      "row": 13
+    },
+    {
+      "id": "canada_sss",
+      "label": "Canada comparable sales growth",
+      "unit": "percent",
+      "values": [
+        0.0445,
+        0.035,
+        0.03,
+        0.03,
+        0.025,
+        0.025
+      ],
+      "rationale": "FY2027 full-year guidance midpoint. Later growth moderates toward maturity.",
+      "guidance": "comparable_sales_growth",
+      "row": 16
+    },
+    {
+      "id": "new_store_ramp",
+      "label": "Opening-period sales fraction for new stores",
+      "unit": "percent",
+      "values": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "rationale": "Analyst timing assumption: half the opening year or quarter, at mature productivity.",
+      "guidance": null,
+      "row": 19
+    },
+    {
+      "id": "canada_gm",
+      "label": "Canada gross margin",
+      "unit": "percent",
+      "values": [
+        0.455,
+        0.455,
+        0.454,
+        0.452,
+        0.45,
+        0.45
+      ],
+      "rationale": "FY2027 full-year guidance midpoint. Later margins assume mild cost pressure.",
+      "guidance": "gross_margin",
+      "row": 22
+    },
+    {
+      "id": "canada_sga",
+      "label": "Canada SG&A / sales",
+      "unit": "percent",
+      "values": [
+        0.1435,
+        0.144,
+        0.144,
+        0.145,
+        0.146,
+        0.146
+      ],
+      "rationale": "FY2027 full-year guidance midpoint. Later operating-cost ratios are estimates.",
+      "guidance": "sga_percent",
+      "row": 25
+    },
+    {
+      "id": "canada_capex",
+      "label": "Canada FY2027 full-year cash capex",
+      "unit": "CAD_thousands",
+      "values": [
+        395000,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rationale": "FY2027 guidance midpoint, less actual YTD capex to obtain the remaining quarter.",
+      "guidance": "capital_expenditures",
+      "row": 28
+    },
+    {
+      "id": "canada_capex_pct",
+      "label": "Canada later-year capex / sales",
+      "unit": "percent",
+      "values": [
+        0.04,
+        0.04,
+        0.035,
+        0.032,
+        0.03,
+        0.03
+      ],
+      "rationale": "Analyst estimate after the current logistics investment cycle. FY2027 uses guidance.",
+      "guidance": null,
+      "row": 31
+    },
+    {
+      "id": "aus_q4_season",
+      "label": "Australia Q4 premium to YTD quarterly average",
+      "unit": "percent",
+      "values": [
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15,
+        0.15
+      ],
+      "rationale": "Analyst seasonality assumption. Used only for the FY2027 remaining quarter.",
+      "guidance": null,
+      "row": 34
+    },
+    {
+      "id": "aus_stores",
+      "label": "Australia net new stores",
+      "unit": "stores",
+      "values": [
+        5,
+        35,
+        40,
+        40,
+        40,
+        40
+      ],
+      "rationale": "Analyst expansion assumptions. Q4 value is the remaining-quarter opening count.",
+      "guidance": null,
+      "row": 37
+    },
+    {
+      "id": "aus_sss",
+      "label": "Australia comparable sales assumption",
+      "unit": "percent",
+      "values": [
+        0.02,
+        0.03,
+        0.03,
+        0.03,
+        0.025,
+        0.025
+      ],
+      "rationale": "Analyst assumption. Company comparable-sales guidance is not supplied for Australia.",
+      "guidance": null,
+      "row": 40
+    },
+    {
+      "id": "aus_gm",
+      "label": "Australia gross margin",
+      "unit": "percent",
+      "values": [
+        0.32,
+        0.33,
+        0.345,
+        0.36,
+        0.375,
+        0.39
+      ],
+      "rationale": "Analyst transformation assumptions. Q4 margin starts near the latest YTD margin.",
+      "guidance": null,
+      "row": 43
+    },
+    {
+      "id": "aus_sga",
+      "label": "Australia SG&A / sales",
+      "unit": "percent",
+      "values": [
+        0.3,
+        0.29,
+        0.28,
+        0.27,
+        0.26,
+        0.25
+      ],
+      "rationale": "Analyst transformation assumptions. Not company guidance.",
+      "guidance": null,
+      "row": 46
+    },
+    {
+      "id": "aus_capex_pct",
+      "label": "Australia capex / sales",
+      "unit": "percent",
+      "values": [
+        0.1,
+        0.1,
+        0.08,
+        0.06,
+        0.05,
+        0.04
+      ],
+      "rationale": "Analyst estimate: elevated refurbishment spending tapers over the forecast.",
+      "guidance": null,
+      "row": 49
+    },
+    {
+      "id": "aus_da_share",
+      "label": "Australia share of standalone D&A",
+      "unit": "percent",
+      "values": [
+        0.2,
+        0.19,
+        0.18,
+        0.17,
+        0.16,
+        0.15
+      ],
+      "rationale": "Analyst allocation anchored near the latest YTD share. It declines as sales scale.",
+      "guidance": null,
+      "row": 52
+    },
+    {
+      "id": "associate_growth",
+      "label": "Dollarcity equity-income growth",
+      "unit": "percent",
+      "values": [
+        0.1,
+        0.12,
+        0.11,
+        0.1,
+        0.09,
+        0.08
+      ],
+      "rationale": "Q4 premium to average YTD quarterly equity income, then annual analyst growth.",
+      "guidance": null,
+      "row": 55
+    },
+    {
+      "id": "associate_payout",
+      "label": "Dollarcity distribution / equity income",
+      "unit": "percent",
+      "values": [
+        0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "rationale": "Q4 assumes no further distribution. Later payouts are analyst assumptions.",
+      "guidance": null,
+      "row": 58
+    },
+    {
+      "id": "associate_contribution",
+      "label": "Dollarcity cash capital contribution",
+      "unit": "CAD_thousands",
+      "values": [
+        0,
+        50000,
+        40000,
+        30000,
+        20000,
+        20000
+      ],
+      "rationale": "Analyst investment assumptions. Q4 assumes no additional call after actual YTD funding.",
+      "guidance": null,
+      "row": 61
+    },
+    {
+      "id": "ppe_da_rate",
+      "label": "PP&E depreciation rate",
+      "unit": "percent",
+      "values": [
+        0.09,
+        0.09,
+        0.09,
+        0.09,
+        0.09,
+        0.09
+      ],
+      "rationale": "Aggregate half-period capex convention, anchored to FY2026 depreciation.",
+      "guidance": null,
+      "row": 64
+    },
+    {
+      "id": "int_da_rate",
+      "label": "Intangible amortization rate",
+      "unit": "percent",
+      "values": [
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14
+      ],
+      "rationale": "Aggregate half-period additions convention. Not an asset-by-asset useful-life schedule.",
+      "guidance": null,
+      "row": 67
+    },
+    {
+      "id": "rou_da_rate",
+      "label": "ROU depreciation rate",
+      "unit": "percent",
+      "values": [
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14
+      ],
+      "rationale": "Analyst annual rate applied to opening ROU assets plus half-period additions.",
+      "guidance": null,
+      "row": 70
+    },
+    {
+      "id": "intang_capex_share",
+      "label": "Intangible share of retail capex",
+      "unit": "percent",
+      "values": [
+        0.09,
+        0.09,
+        0.09,
+        0.09,
+        0.09,
+        0.09
+      ],
+      "rationale": "Analyst split near the FY2026 cash-capex mix. Remaining capex is PP&E.",
+      "guidance": null,
+      "row": 73
+    },
+    {
+      "id": "lease_add_pct",
+      "label": "New lease assets and liabilities / sales",
+      "unit": "percent",
+      "values": [
+        0.052,
+        0.052,
+        0.052,
+        0.052,
+        0.052,
+        0.052
+      ],
+      "rationale": "Analyst assumption near FY2026 additions. ROU and liability additions are equal.",
+      "guidance": null,
+      "row": 76
+    },
+    {
+      "id": "lease_payment_rate",
+      "label": "Annual lease cash payment rate",
+      "unit": "percent",
+      "values": [
+        0.16,
+        0.16,
+        0.16,
+        0.16,
+        0.16,
+        0.16
+      ],
+      "rationale": "Opening lease liability plus half-period additions. Includes lease interest.",
+      "guidance": null,
+      "row": 79
+    },
+    {
+      "id": "lease_interest",
+      "label": "Annual lease interest rate",
+      "unit": "percent",
+      "values": [
+        0.04,
+        0.04,
+        0.04,
+        0.04,
+        0.04,
+        0.04
+      ],
+      "rationale": "Analyst estimate near FY2026 lease interest divided by opening lease debt.",
+      "guidance": null,
+      "row": 82
+    },
+    {
+      "id": "cogs_da_share",
+      "label": "Share of total D&A in cost of sales",
+      "unit": "percent",
+      "values": [
+        0.068,
+        0.068,
+        0.068,
+        0.068,
+        0.068,
+        0.068
+      ],
+      "rationale": "Analyst allocation near latest YTD 27,853 / 408,821. Remaining D&A is standalone.",
+      "guidance": null,
+      "row": 85
+    },
+    {
+      "id": "debt_rate",
+      "label": "Borrowing cash interest rate",
+      "unit": "percent",
+      "values": [
+        0.045,
+        0.045,
+        0.045,
+        0.045,
+        0.045,
+        0.045
+      ],
+      "rationale": "Analyst interest assumption. Borrowings are held at the latest carrying value.",
+      "guidance": null,
+      "row": 88
+    },
+    {
+      "id": "cash_yield",
+      "label": "Cash interest yield",
+      "unit": "percent",
+      "values": [
+        0.02,
+        0.02,
+        0.02,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "rationale": "Analyst assumption on opening cash only, avoiding a cash-interest circularity.",
+      "guidance": null,
+      "row": 91
+    },
+    {
+      "id": "aus_fin_share",
+      "label": "Australia share of financing cost",
+      "unit": "percent",
+      "values": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "rationale": "Analyst allocation for tax calculation. No legal-entity tax model is implied.",
+      "guidance": null,
+      "row": 94
+    },
+    {
+      "id": "can_tax",
+      "label": "Canada marginal tax rate",
+      "unit": "percent",
+      "values": [
+        0.265,
+        0.265,
+        0.265,
+        0.265,
+        0.265,
+        0.265
+      ],
+      "rationale": "FY2026 statutory rate. Holding the rate unchanged is an analyst assumption.",
+      "guidance": null,
+      "row": 97
+    },
+    {
+      "id": "aus_tax",
+      "label": "Australia marginal tax rate",
+      "unit": "percent",
+      "values": [
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "rationale": "ATO standard company rate. No new tax benefit or tax-loss utilization is assumed.",
+      "guidance": null,
+      "row": 100
+    },
+    {
+      "id": "ar_days",
+      "label": "Receivable days",
+      "unit": "days",
+      "values": [
+        2.45,
+        2.45,
+        2.45,
+        2.45,
+        2.45,
+        2.45
+      ],
+      "rationale": "Analyst calibration to latest balance / annualized YTD sales.",
+      "guidance": null,
+      "row": 103
+    },
+    {
+      "id": "inventory_days",
+      "label": "Inventory days",
+      "unit": "days",
+      "values": [
+        97.2,
+        97.2,
+        97.2,
+        97.2,
+        97.2,
+        97.2
+      ],
+      "rationale": "Analyst calibration to latest balance / annualized YTD cost of sales.",
+      "guidance": null,
+      "row": 106
+    },
+    {
+      "id": "prepaid_pct",
+      "label": "Current prepaid expenses / annual sales",
+      "unit": "percent",
+      "values": [
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003,
+        0.003
+      ],
+      "rationale": "Analyst assumption using the latest current-only prepaid presentation.",
+      "guidance": null,
+      "row": 109
+    },
+    {
+      "id": "ap_days",
+      "label": "Payable and accrual days",
+      "unit": "days",
+      "values": [
+        47.4,
+        47.4,
+        47.4,
+        47.4,
+        47.4,
+        47.4
+      ],
+      "rationale": "Analyst calibration to latest payables / annualized YTD cost of sales.",
+      "guidance": null,
+      "row": 112
+    },
+    {
+      "id": "tax_pay_pct",
+      "label": "Closing taxes payable / annual tax expense",
+      "unit": "percent",
+      "values": [
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14
+      ],
+      "rationale": "Analyst payment-timing assumption near the FY2026 closing ratio.",
+      "guidance": null,
+      "row": 115
+    },
+    {
+      "id": "sbc_pct",
+      "label": "Share-based compensation / sales",
+      "unit": "percent",
+      "values": [
+        0.0022,
+        0.0022,
+        0.0022,
+        0.0022,
+        0.0022,
+        0.0022
+      ],
+      "rationale": "Analyst ratio near FY2026. Added to contributed surplus; no cash settlement after Q3.",
+      "guidance": null,
+      "row": 118
+    },
+    {
+      "id": "quarter_dps",
+      "label": "Declared quarterly dividend per share",
+      "unit": "CAD_per_share",
+      "values": [
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12
+      ],
+      "rationale": "Latest declared quarterly dividend. The stub assumes the same per-share amount.",
+      "guidance": null,
+      "row": 121
+    },
+    {
+      "id": "dividend_growth",
+      "label": "Annual dividend growth",
+      "unit": "percent",
+      "values": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "rationale": "Analyst assumption from the FY2027 annualized dividend. Share count stays constant.",
+      "guidance": null,
+      "row": 124
+    },
+    {
+      "id": "current_debt_share",
+      "label": "Current portion of total borrowings",
+      "unit": "percent",
+      "values": [
+        0.108,
+        0.108,
+        0.108,
+        0.108,
+        0.108,
+        0.108
+      ],
+      "rationale": "Presentation assumption near the latest split. Maturities are assumed refinanced.",
+      "guidance": null,
+      "row": 127
+    },
+    {
+      "id": "current_lease_share",
+      "label": "Current portion of lease liabilities",
+      "unit": "percent",
+      "values": [
+        0.136,
+        0.136,
+        0.136,
+        0.136,
+        0.136,
+        0.136
+      ],
+      "rationale": "Presentation assumption near the latest lease-liability split.",
+      "guidance": null,
+      "row": 130
+    }
+  ],
+  "fixed_policy_assumptions": [
+    "No additional buybacks, issuance, cash PSU settlement or acquisition after Q3",
+    "Borrowing principal refinanced and held constant",
+    "No FX or derivative gains forecast",
+    "Goodwill, derivatives, deferred taxes and other non-operating balances held constant",
+    "Australia losses receive no new tax benefit; tax-loss utilization excluded"
+  ]
+}
