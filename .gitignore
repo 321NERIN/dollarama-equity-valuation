@@ -2,6 +2,10 @@
 __pycache__/
 *.py[cod]
 .venv/
+node_modules
+model/previews/
+model/authoring_checks.json
+model/*.inspect.ndjson
 data/raw/*
 !data/raw/README.md
 !data/raw/.gitkeep
