@@ -19,7 +19,7 @@ EXPECTED_UNITS = {
     "canada_comparable_sales_growth": "percent", "gross_margin": "percent",
 }
 CORE_METRICS = set(EXPECTED_UNITS) - {"capital_expenditures_original"}
-ALLOWED_HOSTS = {"www.dollarama.com", "www-prd.dollarama.com", "www.bankofcanada.ca"}
+ALLOWED_HOSTS = {"www.dollarama.com", "www-prd.dollarama.com", "www.bankofcanada.ca", "www.ato.gov.au"}
 
 
 def load_data(root: Path = ROOT) -> tuple[list[dict], list[dict]]:
@@ -118,7 +118,7 @@ def validate(sources: list[dict], observations: list[dict]) -> tuple[list[str], 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--valuation-ready", action="store_true", help="Fail on pending issues")
+    parser.add_argument("--valuation-ready", action="store_true", help="Fail on pending selected-metric source issues; this is not a full valuation gate")
     args = parser.parse_args()
     sources, rows = load_data()
     errors, warnings = validate(sources, rows)
@@ -130,7 +130,7 @@ def main() -> int:
     if errors or (args.valuation_ready and warnings):
         print("FAILED: provenance errors or requested readiness gate not satisfied.")
         return 1
-    print("PASSED: provenance and selected-metric coverage. Full model validation pending.")
+    print("PASSED: provenance and selected-metric coverage. See separate statement, operating and workbook check reports for model validation.")
     return 0
 
 
