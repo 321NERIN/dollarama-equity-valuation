@@ -1,0 +1,82 @@
+{
+  "checked_on": "2026-12-21",
+  "browser": "Google Chrome for Mac, existing signed-in window",
+  "surfaces": [
+    "Desktop window",
+    "Responsive device preview at 375 CSS pixels wide"
+  ],
+  "file_digests": {
+    "index.html": "a6229a201618260d2210a1e78518d6fcf770cabeccb9721a618f8b2f0da1bb78",
+    "demo/styles.css": "508bbefeb52837b15f3997f84ae2f1026ae860ebbba9e0b12e0c7cc7c73bfe4c",
+    "demo/app.js": "b0b89738cc5b2801ff188489d49db0881d2c8ef6eff05952d4a67c22eb0c41d5",
+    "demo/data.js": "51ff9e0bf91e31ccf913e94e1c408ed811c326bd1a9fc70e95e2be05455ca221",
+    "demo/data.json": "c4c7edb95d7d9e653f1759e85e8d0f0d5f21dc586375b902bdff556cd1c2e003"
+  },
+  "checks": [
+    {
+      "check": "Initial page loads from local files without a web server or remote dependencies",
+      "passed": true
+    },
+    {
+      "check": "Chart switches to cash capex with CAD-million axis and correct FY2026 value",
+      "passed": true
+    },
+    {
+      "check": "Selecting the final forecast point displays FY2032E and its model-cell evidence",
+      "passed": true
+    },
+    {
+      "check": "Disabling estimates removes forecast points and restores a reported-year selection",
+      "passed": true
+    },
+    {
+      "check": "Selecting a chart point retains keyboard focus; right arrow advances to FY2027E",
+      "passed": true
+    },
+    {
+      "check": "Historical source dialog displays official URL, printed/PDF page and FY2025 capex classification note",
+      "passed": true
+    },
+    {
+      "check": "Evidence dialog closes with Escape and restores the activating control",
+      "passed": true
+    },
+    {
+      "check": "Verified +1pp case displays revenue +CAD77.05m and closing cash +CAD8.89m",
+      "passed": true
+    },
+    {
+      "check": "Native radio keyboard navigation restores baseline revenue and closing cash",
+      "passed": true
+    },
+    {
+      "check": "Source search displays an honest empty state, filters multiple terms and restores all16 sources",
+      "passed": true
+    },
+    {
+      "check": "375-pixel layout preserves readable chart text through horizontal scrolling",
+      "passed": true
+    },
+    {
+      "check": "375-pixel coverage card, snapshot and driver layout have no text overlap",
+      "passed": true
+    },
+    {
+      "check": "Canada comparable-sales guidance midpoint displays4.45%, distinct from later analyst estimates",
+      "passed": true
+    },
+    {
+      "check": "Driver selector changes to Australia gross margin with a remaining-quarter first-period label",
+      "passed": true
+    },
+    {
+      "check": "Expandable data table shows actuals, hybrid FY2027 and analyst forecasts with CAD-million units",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Visual and interaction checks use the observed Chrome desktop/mobile-preview surfaces, not every browser or physical device.",
+    "Download links and official citation destinations were inspected; every publisher PDF was not re-downloaded during webpage testing.",
+    "The scenario is a recorded saved-workbook example; the webpage does not recalculate the full three-statement model."
+  ]
+}

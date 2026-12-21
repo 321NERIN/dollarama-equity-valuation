@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-12-21",
+  "automated_checks": [
+    {
+      "check": "Packaged JavaScript and JSON carry exactly the same financial data",
+      "passed": true
+    },
+    {
+      "check": "Only FY2022–FY2026 are reported; FY2027–FY2032 remain estimates",
+      "passed": true
+    },
+    {
+      "check": "Every forecast chart value equals the checked workbook forecast summary",
+      "passed": true
+    },
+    {
+      "check": "Every historical chart value has an official source and page location",
+      "passed": true
+    },
+    {
+      "check": "CAD-thousand observations display with the correct million/billion scale",
+      "passed": true
+    },
+    {
+      "check": "The verified scenario exactly matches the saved-workbook input test",
+      "passed": true
+    },
+    {
+      "check": "Returning from the verified test restores baseline outputs and zero deltas",
+      "passed": true
+    },
+    {
+      "check": "Exploring the verified example never mutates the historical dataset",
+      "passed": true
+    },
+    {
+      "check": "Source search supports multiple terms, empty results and a complete reset",
+      "passed": true
+    },
+    {
+      "check": "Guidance and analyst assumptions retain different period and unit labels",
+      "passed": true
+    },
+    {
+      "check": "Published check counts equal their separate underlying reports",
+      "passed": true
+    },
+    {
+      "check": "Page assets exist locally and require no third-party JavaScript or fonts",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "scope": "Dataset provenance, forecast parity, numerical display, verified-case behavior and static package integrity. Browser interaction and visual checks are recorded separately."
+}
