@@ -1,0 +1,827 @@
+{
+  "as_of": "2026-12-21",
+  "annual_observation_count": 112,
+  "interim_observation_count": 84,
+  "guidance_count": 6,
+  "registered_source_count": 16,
+  "passed": true,
+  "provenance_errors": [],
+  "checks": [
+    {
+      "fiscal_year": 2026,
+      "check": "segments_to_consolidated_revenue",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segments_to_consolidated_cost_of_sales",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segments_to_consolidated_gross_profit",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segments_to_consolidated_sga",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segments_to_consolidated_standalone_da",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segments_to_consolidated_equity_accounted_income_raw",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segments_to_consolidated_operating_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segments_to_consolidated_derivative_gain_raw",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segments_to_consolidated_net_financing_costs",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segments_to_consolidated_income_tax_expense",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segments_to_consolidated_net_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segment_cash_capex",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Segment capex equals cash PP&E and intangible additions"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segment_cogs_da",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Segment cost-of-sales D&A plus standalone D&A equals total D&A"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "segment_reported_ebitda",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Reported EBITDA reconciles to EBIT plus all D&A and the unrealized equity-derivative gain"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "Canada_gross_profit",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Segment sales less cost of sales equals gross profit"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "Canada_operating_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Expense-style segment components reconcile to operating income"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "Canada_net_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Segment operating income, financing, derivative and tax entries reconcile to net income"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "Australia_gross_profit",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Segment sales less cost of sales equals gross profit"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "Australia_operating_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Expense-style segment components reconcile to operating income"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "Australia_net_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Segment operating income, financing, derivative and tax entries reconcile to net income"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segments_to_consolidated_revenue",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segments_to_consolidated_cost_of_sales",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segments_to_consolidated_gross_profit",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segments_to_consolidated_sga",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segments_to_consolidated_standalone_da",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segments_to_consolidated_equity_accounted_income_raw",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segments_to_consolidated_operating_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segments_to_consolidated_derivative_gain_raw",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segments_to_consolidated_net_financing_costs",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segments_to_consolidated_income_tax_expense",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segments_to_consolidated_net_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Canadian plus Australian segment observations equal the corresponding consolidated statement amount"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segment_cash_capex",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Segment capex equals cash PP&E and intangible additions"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segment_cogs_da",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Segment cost-of-sales D&A plus standalone D&A equals total D&A"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "segment_reported_ebitda",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Reported EBITDA reconciles to EBIT plus all D&A and the unrealized equity-derivative gain"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "Canada_gross_profit",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Segment sales less cost of sales equals gross profit"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "Canada_operating_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Expense-style segment components reconcile to operating income"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "Canada_net_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Segment operating income, financing, derivative and tax entries reconcile to net income"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "Australia_gross_profit",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Segment sales less cost of sales equals gross profit"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "Australia_operating_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Expense-style segment components reconcile to operating income"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "Australia_net_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Segment operating income, financing, derivative and tax entries reconcile to net income"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "da_components_to_derived",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "ROU depreciation, PP&E depreciation and intangible amortization equal the explicitly derived total"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "da_components_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Asset-note D&A components equal the cash-flow D&A addback"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "da_components_to_derived",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "ROU depreciation, PP&E depreciation and intangible amortization equal the explicitly derived total"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "da_components_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Asset-note D&A components equal the cash-flow D&A addback"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "da_components_to_derived",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "ROU depreciation, PP&E depreciation and intangible amortization equal the explicitly derived total"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "da_components_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Asset-note D&A components equal the cash-flow D&A addback"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "da_components_to_derived",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "ROU depreciation, PP&E depreciation and intangible amortization equal the explicitly derived total"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "da_components_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Asset-note D&A components equal the cash-flow D&A addback"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "da_components_to_derived",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "ROU depreciation, PP&E depreciation and intangible amortization equal the explicitly derived total"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "da_components_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Asset-note D&A components equal the cash-flow D&A addback"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "da_decomposition",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "YTD ROU, derived PP&E and intangible D&A sum to reported total D&A"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "da_total_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "YTD operating D&A input equals the cash-flow reported addback"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "standalone_da_components",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Standalone depreciation plus standalone amortization equals the income-statement D&A line"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "da_cost_of_sales_and_standalone",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Cost-of-sales and standalone D&A equal total D&A"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "lease_liability_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening lease liability plus reported additions, interest and adjustments less cash payments equals closing liability"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "lease_liability_to_balance_sheet",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note closing liability equals current and noncurrent balance-sheet liabilities"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "lease_cash_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note signed cash payment equals the cash-flow face amount"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "lease_interest_to_supplemental",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease interest agrees with the supplemental cash-flow disclosure after its documented sign convention"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "lease_liability_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening lease liability plus reported additions, interest and adjustments less cash payments equals closing liability"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "lease_liability_to_balance_sheet",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note closing liability equals current and noncurrent balance-sheet liabilities"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "lease_cash_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note signed cash payment equals the cash-flow face amount"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "lease_interest_to_supplemental",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease interest agrees with the supplemental cash-flow disclosure after its documented sign convention"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "lease_liability_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening lease liability plus reported additions, interest and adjustments less cash payments equals closing liability"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "lease_liability_to_balance_sheet",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note closing liability equals current and noncurrent balance-sheet liabilities"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "lease_cash_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note signed cash payment equals the cash-flow face amount"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "lease_interest_to_supplemental",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease interest agrees with the supplemental cash-flow disclosure after its documented sign convention"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "lease_liability_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening lease liability plus reported additions, interest and adjustments less cash payments equals closing liability"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "lease_liability_to_balance_sheet",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note closing liability equals current and noncurrent balance-sheet liabilities"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "lease_cash_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note signed cash payment equals the cash-flow face amount"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "lease_interest_to_supplemental",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease interest agrees with the supplemental cash-flow disclosure after its documented sign convention"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "lease_liability_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening lease liability plus reported additions, interest and adjustments less cash payments equals closing liability"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "lease_liability_to_balance_sheet",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note closing liability equals current and noncurrent balance-sheet liabilities"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "lease_cash_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note signed cash payment equals the cash-flow face amount"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "lease_interest_to_supplemental",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease interest agrees with the supplemental cash-flow disclosure after its documented sign convention"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "lease_liability_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening lease liability plus reported additions, interest and adjustments less cash payments equals closing liability"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "lease_liability_to_balance_sheet",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note closing liability equals current and noncurrent balance-sheet liabilities"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "lease_cash_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note signed cash payment equals the cash-flow face amount"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "lease_interest_to_supplemental",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease interest agrees with the supplemental cash-flow disclosure after its documented sign convention"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "rou_asset_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Reported ROU asset additions and adjustments less depreciation reconcile opening to closing assets"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "rou_asset_to_balance_sheet",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note closing ROU assets equal the balance-sheet asset"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "financing_cost_components",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Reported financing-cost components including negative interest revenue equal net financing costs"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "financing_costs_to_is",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Operating-note financing costs equal the income-statement total"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "debt_book_to_bs",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Book borrowings exclude lease liabilities and equal the balance-sheet debt components"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "rou_asset_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Reported ROU asset additions and adjustments less depreciation reconcile opening to closing assets"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "rou_asset_to_balance_sheet",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Lease-note closing ROU assets equal the balance-sheet asset"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "financing_cost_components",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Reported financing-cost components including negative interest revenue equal net financing costs"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "financing_costs_to_is",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Operating-note financing costs equal the income-statement total"
+    },
+    {
+      "fiscal_year": 2027,
+      "check": "debt_book_to_bs",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Book borrowings exclude lease liabilities and equal the balance-sheet debt components"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "capex_bridge_original_components",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "PP&E and intangible cash additions sum to cash capex for each disclosed vintage"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "capex_bridge_latest_components",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "PP&E and intangible cash additions sum to cash capex for each disclosed vintage"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "capex_bridge_investing_financing_offset",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Investing and financing presentation differences offset without creating cash"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "capex_bridge_cash_unchanged",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Cash change is unchanged between disclosure vintages"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "capex_bridge_latest_to_cf",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Latest comparative capex equals the annual ledger's cash additions"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "comparative_bs_bridge_prepaid_expenses_current",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Observed latest minus original presentation equals the explicitly calculated change"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "comparative_bs_bridge_total_current_assets",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Observed latest minus original presentation equals the explicitly calculated change"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "comparative_bs_bridge_accounts_payable_accrued",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Observed latest minus original presentation equals the explicitly calculated change"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "comparative_bs_bridge_derivative_liabilities_current",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Observed latest minus original presentation equals the explicitly calculated change"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "comparative_bs_bridge_total_assets",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Observed latest minus original presentation equals the explicitly calculated change"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "comparative_bs_bridge_total_current_liabilities",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Observed latest minus original presentation equals the explicitly calculated change"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "comparative_bs_bridge_total_liabilities",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Observed latest minus original presentation equals the explicitly calculated change"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "comparative_bs_bridge_total_equity",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Observed latest minus original presentation equals the explicitly calculated change"
+    }
+  ],
+  "coverage_notes": [
+    "Five annual lease-liability rolls and the 39-week interim lease-liability roll are checked.",
+    "Five annual D&A decompositions and the 39-week decomposition are checked.",
+    "ROU asset rolls are checked for FY2026 and the 39-week interim period only. Earlier asset-roll components are not supplied.",
+    "Future guidance period ends are permitted only with an as-of/publication date at or before the information cutoff.",
+    "Original nulls in comparative bridges remain unavailable. They are not interpreted as reported zeros.",
+    "The capex classification explanation is an analyst inference. The arithmetic bridge does not establish an issuer narrative confirmation."
+  ]
+}

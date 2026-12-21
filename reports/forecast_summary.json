@@ -1,0 +1,79 @@
+{
+  "as_of": "2026-12-21",
+  "actual_cutoff": "2026-11-01",
+  "unit": "CAD_thousands",
+  "forecast": [
+    {
+      "fiscal_year": 2027,
+      "classification": "analyst_forecast_with_reported_YTD_for_FY2027",
+      "revenue": 8201724.2523273,
+      "net_income": 1386204.3447724497,
+      "cash_flow_operations": 1915647.1934131326,
+      "cash_capex": 495014.6202076923,
+      "lease_cash_payments": 467964.21786242037,
+      "cash": 558715.9715930199,
+      "total_assets": 8666674.40629013,
+      "total_liabilities_equity": 8666674.406290133
+    },
+    {
+      "fiscal_year": 2028,
+      "classification": "analyst_forecast_with_reported_YTD_for_FY2027",
+      "revenue": 8838152.148563307,
+      "net_income": 1484308.6935625866,
+      "cash_flow_operations": 2052283.173564118,
+      "cash_capex": 405333.50706803205,
+      "lease_cash_payments": 509020.98969389603,
+      "cash": 1493926.6514698765,
+      "total_assets": 10158813.58581125,
+      "total_liabilities_equity": 10158813.58581125
+    },
+    {
+      "fiscal_year": 2029,
+      "classification": "analyst_forecast_with_reported_YTD_for_FY2027",
+      "revenue": 9465593.542035226,
+      "net_income": 1643245.57195905,
+      "cash_flow_operations": 2222170.2928443444,
+      "cash_capex": 374739.57516178605,
+      "lease_cash_payments": 524082.05300351843,
+      "cash": 2623928.6304977164,
+      "total_assets": 11820486.564562181,
+      "total_liabilities_equity": 11820486.564562183
+    },
+    {
+      "fiscal_year": 2030,
+      "classification": "analyst_forecast_with_reported_YTD_for_FY2027",
+      "revenue": 10298678.195182478,
+      "net_income": 1825990.6689938921,
+      "cash_flow_operations": 2431057.4953586995,
+      "cash_capex": 360320.50031542254,
+      "lease_cash_payments": 553861.7997058821,
+      "cash": 3952980.241753407,
+      "total_assets": 13675222.951117843,
+      "total_liabilities_equity": 13675222.951117843
+    },
+    {
+      "fiscal_year": 2031,
+      "classification": "analyst_forecast_with_reported_YTD_for_FY2027",
+      "revenue": 10696469.008486625,
+      "net_income": 1942484.620209002,
+      "cash_flow_operations": 2540797.045209972,
+      "cash_capex": 344704.8834828444,
+      "lease_cash_payments": 564287.9734724795,
+      "cash": 5405999.750453303,
+      "total_assets": 15637246.23807342,
+      "total_liabilities_equity": 15637246.238073422
+    },
+    {
+      "fiscal_year": 2032,
+      "classification": "analyst_forecast_with_reported_YTD_for_FY2027",
+      "revenue": 11299474.449899089,
+      "net_income": 2105300.8950769524,
+      "cash_flow_operations": 2720421.178588451,
+      "cash_capex": 352065.191951231,
+      "lease_cash_payments": 588076.5414426666,
+      "cash": 7001864.446496004,
+      "total_assets": 17760476.395623308,
+      "total_liabilities_equity": 17760476.395623308
+    }
+  ]
+}

@@ -1,0 +1,804 @@
+{
+  "as_of": "2026-12-21",
+  "forecast_reconciliations": [
+    {
+      "check": "Balance sheet",
+      "cell": "Checks!C13",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Balance sheet",
+      "cell": "Checks!D13",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Balance sheet",
+      "cell": "Checks!E13",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Balance sheet",
+      "cell": "Checks!F13",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Balance sheet",
+      "cell": "Checks!G13",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Balance sheet",
+      "cell": "Checks!H13",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Balance sheet",
+      "cell": "Checks!I13",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Balance sheet",
+      "cell": "Checks!J13",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Balance sheet",
+      "cell": "Checks!K13",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cash-flow closing cash equals balance sheet",
+      "cell": "Checks!C14",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cash-flow closing cash equals balance sheet",
+      "cell": "Checks!D14",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cash-flow closing cash equals balance sheet",
+      "cell": "Checks!E14",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cash-flow closing cash equals balance sheet",
+      "cell": "Checks!F14",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cash-flow closing cash equals balance sheet",
+      "cell": "Checks!G14",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cash-flow closing cash equals balance sheet",
+      "cell": "Checks!H14",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cash-flow closing cash equals balance sheet",
+      "cell": "Checks!I14",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cash-flow closing cash equals balance sheet",
+      "cell": "Checks!J14",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cash-flow closing cash equals balance sheet",
+      "cell": "Checks!K14",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "CFO + CFI + CFF equals cash change",
+      "cell": "Checks!C15",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "CFO + CFI + CFF equals cash change",
+      "cell": "Checks!D15",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "CFO + CFI + CFF equals cash change",
+      "cell": "Checks!E15",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "CFO + CFI + CFF equals cash change",
+      "cell": "Checks!F15",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "CFO + CFI + CFF equals cash change",
+      "cell": "Checks!G15",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "CFO + CFI + CFF equals cash change",
+      "cell": "Checks!H15",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "CFO + CFI + CFF equals cash change",
+      "cell": "Checks!I15",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "CFO + CFI + CFF equals cash change",
+      "cell": "Checks!J15",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "CFO + CFI + CFF equals cash change",
+      "cell": "Checks!K15",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Opening cash + change equals closing cash",
+      "cell": "Checks!C16",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Opening cash + change equals closing cash",
+      "cell": "Checks!D16",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Opening cash + change equals closing cash",
+      "cell": "Checks!E16",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Opening cash + change equals closing cash",
+      "cell": "Checks!F16",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Opening cash + change equals closing cash",
+      "cell": "Checks!G16",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Opening cash + change equals closing cash",
+      "cell": "Checks!H16",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Opening cash + change equals closing cash",
+      "cell": "Checks!I16",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Opening cash + change equals closing cash",
+      "cell": "Checks!J16",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Opening cash + change equals closing cash",
+      "cell": "Checks!K16",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Canada plus Australia sales equals group",
+      "cell": "Checks!C17",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Canada plus Australia sales equals group",
+      "cell": "Checks!D17",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Canada plus Australia sales equals group",
+      "cell": "Checks!E17",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Canada plus Australia sales equals group",
+      "cell": "Checks!F17",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Canada plus Australia sales equals group",
+      "cell": "Checks!G17",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Canada plus Australia sales equals group",
+      "cell": "Checks!H17",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Canada plus Australia sales equals group",
+      "cell": "Checks!I17",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Canada plus Australia sales equals group",
+      "cell": "Checks!J17",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Canada plus Australia sales equals group",
+      "cell": "Checks!K17",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "PP&E roll-forward",
+      "cell": "Checks!E18",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "PP&E roll-forward",
+      "cell": "Checks!G18",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "PP&E roll-forward",
+      "cell": "Checks!H18",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "PP&E roll-forward",
+      "cell": "Checks!I18",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "PP&E roll-forward",
+      "cell": "Checks!J18",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "PP&E roll-forward",
+      "cell": "Checks!K18",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Intangible roll-forward",
+      "cell": "Checks!E19",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Intangible roll-forward",
+      "cell": "Checks!G19",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Intangible roll-forward",
+      "cell": "Checks!H19",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Intangible roll-forward",
+      "cell": "Checks!I19",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Intangible roll-forward",
+      "cell": "Checks!J19",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Intangible roll-forward",
+      "cell": "Checks!K19",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "ROU asset roll-forward",
+      "cell": "Checks!E20",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "ROU asset roll-forward",
+      "cell": "Checks!G20",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "ROU asset roll-forward",
+      "cell": "Checks!H20",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "ROU asset roll-forward",
+      "cell": "Checks!I20",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "ROU asset roll-forward",
+      "cell": "Checks!J20",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "ROU asset roll-forward",
+      "cell": "Checks!K20",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Lease liability roll-forward",
+      "cell": "Checks!E21",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Lease liability roll-forward",
+      "cell": "Checks!G21",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Lease liability roll-forward",
+      "cell": "Checks!H21",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Lease liability roll-forward",
+      "cell": "Checks!I21",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Lease liability roll-forward",
+      "cell": "Checks!J21",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Lease liability roll-forward",
+      "cell": "Checks!K21",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Equity investment roll-forward",
+      "cell": "Checks!E22",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Equity investment roll-forward",
+      "cell": "Checks!G22",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Equity investment roll-forward",
+      "cell": "Checks!H22",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Equity investment roll-forward",
+      "cell": "Checks!I22",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Equity investment roll-forward",
+      "cell": "Checks!J22",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Equity investment roll-forward",
+      "cell": "Checks!K22",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Retained earnings roll-forward",
+      "cell": "Checks!E23",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Retained earnings roll-forward",
+      "cell": "Checks!G23",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Retained earnings roll-forward",
+      "cell": "Checks!H23",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Retained earnings roll-forward",
+      "cell": "Checks!I23",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Retained earnings roll-forward",
+      "cell": "Checks!J23",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Retained earnings roll-forward",
+      "cell": "Checks!K23",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "SBC credited to contributed surplus",
+      "cell": "Checks!E24",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "SBC credited to contributed surplus",
+      "cell": "Checks!G24",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "SBC credited to contributed surplus",
+      "cell": "Checks!H24",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "SBC credited to contributed surplus",
+      "cell": "Checks!I24",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "SBC credited to contributed surplus",
+      "cell": "Checks!J24",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "SBC credited to contributed surplus",
+      "cell": "Checks!K24",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Total D&A equals expense components",
+      "cell": "Checks!E25",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Total D&A equals expense components",
+      "cell": "Checks!G25",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Total D&A equals expense components",
+      "cell": "Checks!H25",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Total D&A equals expense components",
+      "cell": "Checks!I25",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Total D&A equals expense components",
+      "cell": "Checks!J25",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Total D&A equals expense components",
+      "cell": "Checks!K25",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cost-of-sales and standalone D&A reconcile",
+      "cell": "Checks!E26",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cost-of-sales and standalone D&A reconcile",
+      "cell": "Checks!G26",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cost-of-sales and standalone D&A reconcile",
+      "cell": "Checks!H26",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cost-of-sales and standalone D&A reconcile",
+      "cell": "Checks!I26",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cost-of-sales and standalone D&A reconcile",
+      "cell": "Checks!J26",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Cost-of-sales and standalone D&A reconcile",
+      "cell": "Checks!K26",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Dividend payable / payment roll-forward",
+      "cell": "Checks!E27",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Dividend payable / payment roll-forward",
+      "cell": "Checks!G27",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Dividend payable / payment roll-forward",
+      "cell": "Checks!H27",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Dividend payable / payment roll-forward",
+      "cell": "Checks!I27",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Dividend payable / payment roll-forward",
+      "cell": "Checks!J27",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Dividend payable / payment roll-forward",
+      "cell": "Checks!K27",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Borrowing roll-forward",
+      "cell": "Checks!E28",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Borrowing roll-forward",
+      "cell": "Checks!G28",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Borrowing roll-forward",
+      "cell": "Checks!H28",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Borrowing roll-forward",
+      "cell": "Checks!I28",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Borrowing roll-forward",
+      "cell": "Checks!J28",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "Borrowing roll-forward",
+      "cell": "Checks!K28",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "E34",
+      "cell": "Checks!E34",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "E35",
+      "cell": "Checks!E35",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "E36",
+      "cell": "Checks!E36",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "F37",
+      "cell": "Checks!F37",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "F38",
+      "cell": "Checks!F38",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "F39",
+      "cell": "Checks!F39",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "G41",
+      "cell": "Checks!G41",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "I42",
+      "cell": "Checks!I42",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "J43",
+      "cell": "Checks!J43",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "F45",
+      "cell": "Checks!F45",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "F46",
+      "cell": "Checks!F46",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "F47",
+      "cell": "Checks!F47",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "F48",
+      "cell": "Checks!F48",
+      "value": 0,
+      "passed": true
+    },
+    {
+      "check": "F49",
+      "cell": "Checks!F49",
+      "value": 0,
+      "passed": true
+    }
+  ],
+  "input_tests": [
+    {
+      "input": "Assumptions!G17",
+      "change": "Increase comparable sales by 1 percentage point",
+      "baselineSales": 8838152.148563307,
+      "changedSales": 8915202.343054177,
+      "baselineCash": 1493926.6514698765,
+      "changedCash": 1502819.007806555,
+      "actualsUnchanged": true,
+      "passed": true
+    },
+    {
+      "input": "Assumptions!G17",
+      "change": "Clear a required forecast input",
+      "observed": "#N/A",
+      "passed": true
+    },
+    {
+      "input": "Assumptions!G17",
+      "change": "Use a valid zero growth rate",
+      "observed": 8568476.467845267,
+      "passed": true
+    },
+    {
+      "input": "Assumptions!K44",
+      "change": "Raise the final-year Australia margin by 1 percentage point",
+      "before": 2105300.8950769524,
+      "after": 2114457.565994933,
+      "earlierYearUnchanged": true,
+      "passed": true
+    },
+    {
+      "input": "Source Data!H823",
+      "change": "Clear an original required gross-margin guidance bound",
+      "netIncome": "#N/A",
+      "revenue": 8201724.2523273,
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "native_Excel_application_recalculation": "Not tested. Saved XLSX reopened and recalculated with Artifact Tool.",
+  "source_status": "Annual statements audited; FY2027 YTD interim statements unaudited.",
+  "native_Excel_file_opening": {
+    "tested": true,
+    "checked_on": "2026-12-21",
+    "application": "Microsoft Excel for Mac",
+    "result": "Delivered XLSX opened on Cover without a repair or error prompt, then closed without saving.",
+    "scope": "Opening compatibility only. Native Excel formula mutation and recalculation were not tested."
+  }
+}

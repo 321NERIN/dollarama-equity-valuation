@@ -1,0 +1,269 @@
+{
+  "as_of": "2026-12-21",
+  "period_end": "2026-11-01",
+  "weeks": 39,
+  "observation_count": 122,
+  "passed": true,
+  "provenance_errors": [],
+  "checks": [
+    {
+      "check": "gross_profit",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Sales less cost of sales equals reported gross profit"
+    },
+    {
+      "check": "operating_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Reported expense-style components reconcile to operating income"
+    },
+    {
+      "check": "earnings_before_tax",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Operating income less financing costs and raw derivative entry equals pretax earnings"
+    },
+    {
+      "check": "net_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Pretax earnings less income taxes equals net earnings"
+    },
+    {
+      "check": "other_comprehensive_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Individual OCI components equal reported OCI"
+    },
+    {
+      "check": "total_comprehensive_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Net earnings plus OCI equals total comprehensive income"
+    },
+    {
+      "check": "current_assets",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Current-asset face components equal reported subtotal"
+    },
+    {
+      "check": "total_assets",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Current and noncurrent asset components equal reported total assets"
+    },
+    {
+      "check": "current_liabilities",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Current-liability components equal reported subtotal"
+    },
+    {
+      "check": "total_liabilities",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Current and noncurrent liability components equal reported total"
+    },
+    {
+      "check": "total_equity",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Equity components equal reported total equity"
+    },
+    {
+      "check": "balance_sheet",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Total assets equal total liabilities plus equity"
+    },
+    {
+      "check": "face_liabilities_equity",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Liabilities and equity equal the reported face total"
+    },
+    {
+      "check": "cash_before_working_capital",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Net income plus noncash/financing adjustments equals the operating subtotal"
+    },
+    {
+      "check": "cash_flow_operations",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Operating subtotal plus working-capital cash change equals CFO"
+    },
+    {
+      "check": "cash_flow_investing",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Signed investing cash flows equal reported CFI"
+    },
+    {
+      "check": "cash_flow_financing",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Financing cash flows include treasury dividends received and exclude supplemental lease interest"
+    },
+    {
+      "check": "cash_change",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "CFO plus CFI plus CFF equals reported cash change"
+    },
+    {
+      "check": "cash_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening cash plus reported change equals closing cash"
+    },
+    {
+      "check": "cross_statement_net_income",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Income-statement net earnings equal the cash-flow starting net earnings"
+    },
+    {
+      "check": "cross_statement_cash",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Interim balance-sheet cash equals cash-flow closing cash"
+    },
+    {
+      "check": "cash_opening_to_annual",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Interim opening cash equals audited FY2026 closing cash"
+    },
+    {
+      "check": "working_capital_note_components",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Working-capital note components equal reported note total"
+    },
+    {
+      "check": "working_capital_note_to_face",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Working-capital note total equals cash-flow face amount"
+    },
+    {
+      "check": "common_share_rollforward",
+      "residual": 0,
+      "unit": "shares",
+      "passed": true,
+      "definition": "Opening shares less repurchases plus issuances equals closing common shares"
+    },
+    {
+      "check": "common_share_opening_to_annual",
+      "residual": 0,
+      "unit": "shares",
+      "passed": true,
+      "definition": "Interim opening common shares equal audited FY2026 closing shares"
+    },
+    {
+      "check": "share_capital_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening share capital plus reported changes equals closing share capital"
+    },
+    {
+      "check": "treasury_shares_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening treasury shares plus treasury dividends equals closing balance"
+    },
+    {
+      "check": "contributed_surplus_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening contributed surplus plus reported changes equals closing balance"
+    },
+    {
+      "check": "retained_earnings_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening retained earnings plus earnings, dividends, repurchases and PSU changes equals closing balance"
+    },
+    {
+      "check": "aoci_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening AOCI plus OCI and hedge transfer equals closing AOCI"
+    },
+    {
+      "check": "total_equity_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening equity plus reported net equity changes equals closing total equity"
+    },
+    {
+      "check": "dividend_payable_rollforward",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Opening dividend payable plus declared dividends less paid dividends equals closing payable"
+    },
+    {
+      "check": "equity_net_income_to_is",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Statement-of-equity net income equals income-statement net income"
+    },
+    {
+      "check": "equity_oci_to_is",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Statement-of-equity OCI equals income-statement OCI"
+    },
+    {
+      "check": "treasury_dividends_to_cash_flow",
+      "residual": 0,
+      "unit": "CAD_thousands",
+      "passed": true,
+      "definition": "Treasury dividends received agree between equity and cash-flow statements"
+    }
+  ],
+  "notes": [
+    "Interim statements are unaudited and cover 39 weeks for flow measures.",
+    "Balance-sheet values are reported quarter-end stocks, not 39-week sums.",
+    "Opening-balance checks use the committed audited FY2026 ledger.",
+    "Supplemental lease interest is already included in lease cash payments.",
+    "No missing observation is replaced by an invented zero."
+  ]
+}

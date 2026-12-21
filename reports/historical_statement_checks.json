@@ -1,0 +1,849 @@
+{
+  "as_of": "2026-12-21",
+  "observation_count": 489,
+  "source_count": 4,
+  "passed": true,
+  "provenance_errors": [],
+  "checks": [
+    {
+      "fiscal_year": 2022,
+      "check": "gross_profit",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Sales less cost of sales equals reported gross profit"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "operating_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Gross profit less SG&A, standalone D&A and raw expense-style equity earnings entry"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "earnings_before_tax",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Operating income less financing costs and raw derivative entry equals pretax earnings"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "net_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Pretax earnings less tax equals net earnings"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "other_comprehensive_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported individual OCI components equal reported total OCI"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "total_comprehensive_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Net earnings plus OCI equals total comprehensive income"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "current_assets",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported current-asset components equal the face subtotal"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "total_assets",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current assets plus noncurrent-asset components equal total assets"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "current_liabilities",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current-liability components equal the face subtotal"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "total_liabilities",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current liabilities plus noncurrent components equal total liabilities"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "total_equity",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Equity components equal reported total equity"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "balance_sheet",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Total assets equal total liabilities plus total equity"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "liabilities_equity_face_total",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported liabilities and equity equal reported face total"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "cash_before_working_capital",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Net earnings plus operating adjustments equal reported subtotal"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "cash_flow_operations",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Operating subtotal plus working-capital cash change equals CFO"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "cash_flow_investing",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Signed investing cash-flow components equal reported CFI"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "cash_flow_financing",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Signed financing components equal CFF; supplemental lease interest is excluded"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "cash_change",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "CFO plus CFI plus CFF equals reported change in cash"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "cash_rollforward",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Beginning cash plus change equals ending cash"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "cross_statement_net_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Income-statement net earnings equal the cash-flow starting net earnings"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "cross_statement_cash",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Balance-sheet cash equals cash-flow ending cash"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "working_capital_note_components",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Working-capital note components equal the reported note total"
+    },
+    {
+      "fiscal_year": 2022,
+      "check": "working_capital_note_to_face",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Working-capital note total equals the face cash-flow change"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "gross_profit",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Sales less cost of sales equals reported gross profit"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "operating_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Gross profit less SG&A, standalone D&A and raw expense-style equity earnings entry"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "earnings_before_tax",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Operating income less financing costs and raw derivative entry equals pretax earnings"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "net_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Pretax earnings less tax equals net earnings"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "other_comprehensive_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported individual OCI components equal reported total OCI"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "total_comprehensive_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Net earnings plus OCI equals total comprehensive income"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "current_assets",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported current-asset components equal the face subtotal"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "total_assets",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current assets plus noncurrent-asset components equal total assets"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "current_liabilities",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current-liability components equal the face subtotal"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "total_liabilities",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current liabilities plus noncurrent components equal total liabilities"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "total_equity",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Equity components equal reported total equity"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "balance_sheet",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Total assets equal total liabilities plus total equity"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "liabilities_equity_face_total",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported liabilities and equity equal reported face total"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "cash_before_working_capital",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Net earnings plus operating adjustments equal reported subtotal"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "cash_flow_operations",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Operating subtotal plus working-capital cash change equals CFO"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "cash_flow_investing",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Signed investing cash-flow components equal reported CFI"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "cash_flow_financing",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Signed financing components equal CFF; supplemental lease interest is excluded"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "cash_change",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "CFO plus CFI plus CFF equals reported change in cash"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "cash_rollforward",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Beginning cash plus change equals ending cash"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "cross_statement_net_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Income-statement net earnings equal the cash-flow starting net earnings"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "cross_statement_cash",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Balance-sheet cash equals cash-flow ending cash"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "working_capital_note_components",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Working-capital note components equal the reported note total"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "working_capital_note_to_face",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Working-capital note total equals the face cash-flow change"
+    },
+    {
+      "fiscal_year": 2023,
+      "check": "cross_year_cash",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Cash-flow opening cash equals the previous fiscal year's closing cash"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "gross_profit",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Sales less cost of sales equals reported gross profit"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "operating_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Gross profit less SG&A, standalone D&A and raw expense-style equity earnings entry"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "earnings_before_tax",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Operating income less financing costs and raw derivative entry equals pretax earnings"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "net_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Pretax earnings less tax equals net earnings"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "other_comprehensive_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported individual OCI components equal reported total OCI"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "total_comprehensive_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Net earnings plus OCI equals total comprehensive income"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "current_assets",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported current-asset components equal the face subtotal"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "total_assets",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current assets plus noncurrent-asset components equal total assets"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "current_liabilities",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current-liability components equal the face subtotal"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "total_liabilities",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current liabilities plus noncurrent components equal total liabilities"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "total_equity",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Equity components equal reported total equity"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "balance_sheet",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Total assets equal total liabilities plus total equity"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "liabilities_equity_face_total",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported liabilities and equity equal reported face total"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "cash_before_working_capital",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Net earnings plus operating adjustments equal reported subtotal"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "cash_flow_operations",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Operating subtotal plus working-capital cash change equals CFO"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "cash_flow_investing",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Signed investing cash-flow components equal reported CFI"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "cash_flow_financing",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Signed financing components equal CFF; supplemental lease interest is excluded"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "cash_change",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "CFO plus CFI plus CFF equals reported change in cash"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "cash_rollforward",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Beginning cash plus change equals ending cash"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "cross_statement_net_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Income-statement net earnings equal the cash-flow starting net earnings"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "cross_statement_cash",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Balance-sheet cash equals cash-flow ending cash"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "working_capital_note_components",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Working-capital note components equal the reported note total"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "working_capital_note_to_face",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Working-capital note total equals the face cash-flow change"
+    },
+    {
+      "fiscal_year": 2024,
+      "check": "cross_year_cash",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Cash-flow opening cash equals the previous fiscal year's closing cash"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "gross_profit",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Sales less cost of sales equals reported gross profit"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "operating_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Gross profit less SG&A, standalone D&A and raw expense-style equity earnings entry"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "earnings_before_tax",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Operating income less financing costs and raw derivative entry equals pretax earnings"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "net_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Pretax earnings less tax equals net earnings"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "other_comprehensive_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported individual OCI components equal reported total OCI"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "total_comprehensive_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Net earnings plus OCI equals total comprehensive income"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "current_assets",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported current-asset components equal the face subtotal"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "total_assets",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current assets plus noncurrent-asset components equal total assets"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "current_liabilities",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current-liability components equal the face subtotal"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "total_liabilities",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current liabilities plus noncurrent components equal total liabilities"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "total_equity",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Equity components equal reported total equity"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "balance_sheet",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Total assets equal total liabilities plus total equity"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "liabilities_equity_face_total",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported liabilities and equity equal reported face total"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "cash_before_working_capital",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Net earnings plus operating adjustments equal reported subtotal"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "cash_flow_operations",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Operating subtotal plus working-capital cash change equals CFO"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "cash_flow_investing",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Signed investing cash-flow components equal reported CFI"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "cash_flow_financing",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Signed financing components equal CFF; supplemental lease interest is excluded"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "cash_change",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "CFO plus CFI plus CFF equals reported change in cash"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "cash_rollforward",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Beginning cash plus change equals ending cash"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "cross_statement_net_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Income-statement net earnings equal the cash-flow starting net earnings"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "cross_statement_cash",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Balance-sheet cash equals cash-flow ending cash"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "working_capital_note_components",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Working-capital note components equal the reported note total"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "working_capital_note_to_face",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Working-capital note total equals the face cash-flow change"
+    },
+    {
+      "fiscal_year": 2025,
+      "check": "cross_year_cash",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Cash-flow opening cash equals the previous fiscal year's closing cash"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "gross_profit",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Sales less cost of sales equals reported gross profit"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "operating_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Gross profit less SG&A, standalone D&A and raw expense-style equity earnings entry"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "earnings_before_tax",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Operating income less financing costs and raw derivative entry equals pretax earnings"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "net_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Pretax earnings less tax equals net earnings"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "other_comprehensive_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported individual OCI components equal reported total OCI"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "total_comprehensive_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Net earnings plus OCI equals total comprehensive income"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "current_assets",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported current-asset components equal the face subtotal"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "total_assets",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current assets plus noncurrent-asset components equal total assets"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "current_liabilities",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current-liability components equal the face subtotal"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "total_liabilities",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Current liabilities plus noncurrent components equal total liabilities"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "total_equity",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Equity components equal reported total equity"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "balance_sheet",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Total assets equal total liabilities plus total equity"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "liabilities_equity_face_total",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Reported liabilities and equity equal reported face total"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "cash_before_working_capital",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Net earnings plus operating adjustments equal reported subtotal"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "cash_flow_operations",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Operating subtotal plus working-capital cash change equals CFO"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "cash_flow_investing",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Signed investing cash-flow components equal reported CFI"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "cash_flow_financing",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Signed financing components equal CFF; supplemental lease interest is excluded"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "cash_change",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "CFO plus CFI plus CFF equals reported change in cash"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "cash_rollforward",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Beginning cash plus change equals ending cash"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "cross_statement_net_income",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Income-statement net earnings equal the cash-flow starting net earnings"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "cross_statement_cash",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Balance-sheet cash equals cash-flow ending cash"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "working_capital_note_components",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Working-capital note components equal the reported note total"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "working_capital_note_to_face",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Working-capital note total equals the face cash-flow change"
+    },
+    {
+      "fiscal_year": 2026,
+      "check": "cross_year_cash",
+      "residual_CAD_thousands": 0,
+      "passed": true,
+      "definition": "Cash-flow opening cash equals the previous fiscal year's closing cash"
+    }
+  ],
+  "notes": [
+    "Exact checks use unrounded reported CAD-thousand observations.",
+    "Absent optional face lines are not inserted into the observation ledger.",
+    "Expense-style negative equity earnings entries retain their reported signs.",
+    "Supplemental lease interest is included in reported lease payments and is not deducted again.",
+    "Historical reconciliation does not establish forecast or valuation readiness."
+  ]
+}
