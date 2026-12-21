@@ -1,6 +1,6 @@
 # Model design
 
-This is a proposed modeling convention. No numerical forecast inputs have been selected.
+The three-statement forecast is implemented in the Excel workbook. Its selected assumptions and limitations are documented in [the model guide](model_guide.md). The valuation conventions below remain the design for the next stage.
 
 ## Reporting and timing
 

@@ -1,21 +1,48 @@
-# Source review — 21 December 2026
+# Historical data quality log
 
-This checkpoint contains selected historical metrics, not a complete three-statement ledger or investment recommendation. The latest verified completed year is FY2026 (1 February2026); the five-year window is FY2022–FY2026. Latest interim MD&A is Q3FY2027, ended1 November2026, published10 December2026. Do not label FY2027 as completed history.
+Review date: December 21, 2026.
 
-## Reporting boundaries
+## FY2022 operating cash flow
 
-- FY2025 includes53 weeks; FY2022,2023,2024,2026 include52. Comparable-sales percentages use the issuer's comparable basis.
-- Dollarama consolidated The Reject Shop (now Dollarama Australia) from22 July2025 following acquisition on21 July2025. FY2026 consolidated sales therefore include a partial Australia year; Canadian store counts and Canadian comparable-sales growth must not be used as consolidated growth drivers without a segment bridge. FY2026 MD&A printed pp2,7–8; FY2026 FS Note6 printed p22 / PDF p29.
-- Dollarcity remains equity-accounted. CARS ownership is60.1%, ICM80.05%; majority ownership does not make their sales consolidated. FY2026 FS Note3 printed p7 / PDF p14 and Note11 printed pp26–30 / PDF pp33–37.
-- IFRS16 fixed/indexed rentals are lease liabilities, while variable/non-indexed occupancy charges remain in cost of sales. Lease liabilities and right-of-use depreciation need consistent DCF/EV treatment. FY2024 MD&A printed pp5–6; FY2026 FS Note3 lease policy; confirm the detailed lease schedule before building the complete model.
+The FY2023 comparative reports FY2022 CFO of CAD 1,159,218 thousand. Note 2 moves CAD 93,335 thousand of interest payments from operating to financing activities. The historical ledger uses the reclassified presentation. Total cash is unchanged.
 
-## Data quality issues
+Sources: [FY2023 MD&A, printed/PDF p. 12](https://www.dollarama.com/en-CA/corp/wp-content/uploads/2022/06/DOL-Q4FY23-MDA-EN-SEDAR.pdf#page=12) and [FY2023 statements, note 2, printed p. 6 / PDF p. 12](https://www.dollarama.com/en-CA/corp/wp-content/uploads/2022/06/DOL-FY2023-FS-EN.pdf#page=12).
 
-1. FY2022 CFO uses the FY2023 comparative, CAD1,159,218 thousand. FY2023 FS Note2 printed p6 / PDF p12 explicitly moves CAD93,335 thousand of interest paid from operating to financing. The original FY2022 cash-flow presentation should not be mixed with later years.
-2. FY2025 capex differs across publications: original FY2025 MD&A printed p7 reports246,869; latest FY2026 MD&A printed p6 comparative reports243,450 (all CAD thousands). FY2026 FS printed p4 / PDF p11 lists PP&E212,828 + intangible30,622 =243,450. Both values are preserved; cause and normalization remain pending. Do not silently overwrite the original or use the row for valuation until resolved.
+## FY2025 cash-capex presentation
 
-## Metric dictionary
+All amounts below are CAD thousands.
 
-`revenue`: issuer Sales; `net_income`: issuer Net earnings; `cash_flow_operations`: reported CFO after the relevant publication's presentation; `capital_expenditures`: issuer capex including PP&E and intangible additions; `canada_store_count`: end-of-period Canadian stores; `canada_comparable_sales_growth`: issuer Canadian comparable-sales growth; `gross_margin`: issuer consolidated gross margin. Currency metrics are CAD thousands; percentages are reported percentage units (4.6=4.6%); counts are stores. Missing valuation inputs remain unset.
+| Item | Original FY2025 publication | Later FY2026 comparative |
+| --- | ---: | ---: |
+| PP&E cash additions | 212,828 | 212,828 |
+| Intangible cash additions | 34,041 | 30,622 |
+| Cash capex | 246,869 | 243,450 |
+| Investing cash flow | (224,138) | (220,719) |
+| Debt and financing cash-payment line | (105,071) | (108,490) |
+| Financing cash flow | (1,611,231) | (1,614,650) |
+| Change in cash | (191,230) | (191,230) |
 
-All MD&A `printed_page` and `pdf_page` values in the metric CSV are1-based and coincide. The CSV links each observation to an official issuer PDF and page. The source manifest includes all five years' annual FS and MD&A plus the latest interim MD&A. Report PDF filenames sometimes contain stale Word metadata or upload-folder years; the cover and report date control identification.
+The model uses the later cash-capex comparative, which equals its reported PP&E and intangible cash additions. The original observation is retained. The CAD 3,419 difference moves equally between investing and financing flows. Interpreting it as a financing classification change is an arithmetic inference; an explicit issuer narrative was not located. The combined financing cash-payment line must not be treated as pure interest for a tax-shield calculation.
+
+Sources: [FY2025 statements, printed p. 4 / PDF p. 10](https://www.dollarama.com/en-CA/corp/wp-content/uploads/2024/06/Q4FY25-DOL-FS-EN.pdf#page=10) and [FY2026 statements, printed p. 4 / PDF p. 11](https://www.dollarama.com/en-CA/corp/wp-content/uploads/2025/06/Q4FY26-DOL-FS-EN-web.pdf#page=11). Full source details and supporting financing-note observations are retained in `data/processed/operating_inputs.json`.
+
+## FY2026 balance-sheet comparative presentation
+
+The original audited statements show current prepaid expenses of 38,452. The latest interim comparative shows current prepayments of 24,818 plus other non-current assets of 13,634. It also moves 60 from accounts payable/accruals to current derivative liabilities. Total assets, liabilities and equity are unchanged.
+
+The annual source ledger preserves the original audited presentation. The forecast starts from the latest quarter's own reported balances. No balance-sheet amounts are silently spliced across the two presentations. The interim acquisition note states that final purchase-price allocation did not adjust the preliminary values, so the classification difference is not described as an acquisition measurement adjustment.
+
+Sources: [FY2026 statements, printed p. 1 / PDF p. 8](https://www.dollarama.com/en-CA/corp/wp-content/uploads/2025/06/Q4FY26-DOL-FS-EN-web.pdf#page=8) and [Q3 FY2027 statements, printed p. 1 / PDF p. 2 and note 5](https://www-prd.dollarama.com/en-CA/corp/wp-content/uploads/2026/12/Q3FY27-DOL-FS-ENG.pdf#page=2).
+
+## Other historical book changes
+
+The interim report does not disclose complete PP&E and intangible rollforwards. Comparing reported opening/closing balances with cash additions and total depreciation gives unallocated YTD differences of minus 1,886 for PP&E and plus 768 for intangible assets. Disposal proceeds are not disposal book value. These differences are displayed as analytical historical reconciliations, not assigned to an unverified cause or extended as forecast plugs.
+
+## Coverage and comparability
+
+- FY2025 has 53 weeks. The model also accounts for the 53-week FY2030 forecast calendar.
+- FY2026 contains a partial Australian acquisition period. Canada-only stores and comparable sales are distinct from group financial totals.
+- Dollarcity remains equity accounted. Its revenue is excluded from consolidated retail sales.
+- Total D&A includes cost-of-sales depreciation. Lease cash payments include interest.
+- Annual statements are audited; the 39-week FY2027 interim data are unaudited.
+- No market quote, beta, WACC, terminal growth, peer multiple or target price is supplied at this checkpoint.
