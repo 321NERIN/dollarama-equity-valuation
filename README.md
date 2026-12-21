@@ -6,6 +6,8 @@ A source-documented equity research project on Dollarama Inc. (TSX: DOL), combin
 
 [Open the Excel model](model/Dollarama_Three_Statement_Model.xlsx) · [Model guide](docs/model_guide.md) · [Forecast checks](reports/model_checks.json)
 
+**Project showcase:** [Open the live demo](https://321nerin.github.io/dollarama-equity-valuation/) · [Demo source](index.html) · [How to explore it](docs/demo_guide.md). The English presentation includes interactive financial charts, observation-level evidence, a verified workbook example, driver explanations and searchable official sources. You can also download the repository and open `index.html` directly; all page assets and data are included.
+
 Research information cutoff: **December 21, 2026**. The latest completed annual period is FY2026; FY2027 Q3 is a separate interim update. Publication dates and financial period ends are kept separate. [Official reporting index](https://www.dollarama.com/en-CA/corp/financial-reporting).
 
 ## Start here
@@ -46,6 +48,7 @@ python3 scripts/download_sources.py
 | 4 | Comparable-company analysis and football field | Pending |
 | 5 | Two-page recommendation and scenario analysis | Pending |
 | Optional | Interactive DCF calculator aligned with the existing portfolio | Pending |
+| Showcase | Interactive financial-model presentation, sourced charts and a verified workbook example | Complete |
 
 ## Valuation discipline
 
@@ -61,4 +64,11 @@ With `@oai/artifact-tool` available to Node, rebuild the workbook and its formul
 
 ```bash
 node scripts/build_workbook.mjs
+```
+
+Refresh and verify the static demo after changing the model:
+
+```bash
+python3 scripts/build_demo_data.py
+node scripts/test_demo.cjs
 ```
